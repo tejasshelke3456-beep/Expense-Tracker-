@@ -55,22 +55,8 @@ cd Expense-Tracker-
 
 3. Run the project
 
-Simply open **index.html** in your browser.
+Simply open **index.html** in your browser
 
----
-
-## 📷 Screenshots
-
-> Add screenshots of your project here.
-
-Example:
-
-```
-screenshots/home.png
-screenshots/dashboard.png
-```
-
----
 
 ## 🎯 Future Improvements
 
